@@ -22,14 +22,19 @@
 
   <p>AI Video Category Map is a research tool for an independent creator. Within the developer's own sample of about 800 channels found through YouTube search, it tags which channels publish fully AI-generated videos and in which content categories, and compares public statistics of these channels. It reads public data through the YouTube Data API. The developer uses the results to plan original channels of their own.</p>
 
-  <h2>What the tool does</h2>
+  <h2>What the tool does now</h2>
   <ul>
     <li>Finds popular videos by country, duration and date range with the YouTube Data API search.</li>
     <li>Reads public metadata and public statistics of these videos and their channels: publication date, duration, language, channel country, Made for Kids status, public view and subscriber counts.</li>
-    <li>Tags each channel with a content category and marks whether its videos are fully AI-generated. The AI-generated mark is assigned by looking at the public video itself, manually and with the Google Gemini API, which accepts public YouTube video URLs.</li>
-    <li>Computes simple metrics per category within the sample: number of sampled channels, medians and quartiles of public view counts, upload frequency, share of videos up to 180 seconds, share of videos marked Made for Kids, growth of channel views between two snapshots taken 7 days apart.</li>
-    <li>The developer runs the analysis with AI assistants: Google Gemini (watches public videos by URL) and Anthropic Claude (writes and runs the analysis scripts).</li>
-    <li>Labels every tag and metric it computes as calculated by the developer, not sourced from the YouTube API.</li>
+    <li>Shows this data as returned by the API, per channel or per search response, and deletes it within 30 days.</li>
+    <li>The developer writes and runs the scripts with an AI assistant, Anthropic Claude.</li>
+  </ul>
+
+  <h2>What it will do if YouTube approves the additional policies for derived metrics and data storage</h2>
+  <ul>
+    <li>Tag each channel with a content category and mark whether its videos are fully AI-generated. The AI-generated mark is assigned by looking at the public video itself, manually and with the Google Gemini API, which accepts public YouTube video URLs.</li>
+    <li>Compute simple metrics per category within the sample: number of sampled channels, medians and quartiles of public view counts, upload frequency, share of videos up to 180 seconds, share of videos marked Made for Kids, growth of channel views between two snapshots taken 7 days apart.</li>
+    <li>Label every tag and metric it computes as calculated by the developer, not sourced from the YouTube API.</li>
   </ul>
 
   <h2>What the tool does not do</h2>

@@ -27,18 +27,19 @@
   <h2>What data the tool accesses</h2>
   <p>The tool calls the YouTube Data API with an API key only. It does not use OAuth, does not ask anyone to sign in with a Google account, and never requests, collects or stores YouTube login credentials. It accesses only public data about videos and channels:</p>
   <ul>
-    <li>video and channel IDs, titles, descriptions and channel names;</li>
-    <li>publication date, duration, YouTube category ID, default language, channel country as set by the channel owner, and Made for Kids status;</li>
+    <li>video and channel IDs, titles, descriptions, channel names and handles;</li>
+    <li>publication date, duration, YouTube category ID, default language, channel country as set by the channel owner, channel creation date, number of videos, uploads playlist ID, and Made for Kids status;</li>
     <li>public statistics: view, like, comment and subscriber counts.</li>
   </ul>
   <p>The tool does not access any data about people who watch videos, and it does not download or store videos, audio or thumbnails.</p>
 
   <h2>How the data is used</h2>
+  <p>Now: the tool shows the data as returned by the API, per channel or per search response, for the developer's own research and planning.</p>
+  <p>Only if YouTube approves the developer's request under its additional policies for derived metrics and data storage:</p>
   <ul>
-    <li>The developer tags channels and videos with a content category and with a mark of whether a video is fully AI-generated. The mark is assigned by looking at the public video itself, manually and with the Google Gemini API, which receives the public URL of the video.</li>
-    <li>The tool computes simple metrics per category, such as the number of channels, medians of public view counts, upload frequency and growth of channel views between two snapshots.</li>
-    <li>Every tag and metric computed by the tool is labelled as calculated by the developer and not sourced from the YouTube API.</li>
-    <li>The results are used for the developer's own research and planning.</li>
+    <li>the developer will tag channels and videos with a content category and with a mark of whether a video is fully AI-generated, next to the YouTube category, not instead of it. The mark is assigned by looking at the public video itself, manually and with the Google Gemini API, which receives the public URL of the video;</li>
+    <li>the tool will compute simple metrics per category within the developer's sample, such as the number of sampled channels, medians of public view counts, upload frequency and growth of channel views between two snapshots;</li>
+    <li>every tag and metric computed by the tool will be labelled as calculated by the developer and not sourced from the YouTube API.</li>
   </ul>
 
   <h2>Sharing</h2>
