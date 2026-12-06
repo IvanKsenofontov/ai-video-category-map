@@ -31,4 +31,4 @@ a { color: var(--link); }
 footer { border-top: 1px solid var(--line); padding-top: 20px; padding-bottom: 40px; color: var(--muted); font-size: 14px; }
 footer .links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-bottom: 16px; }
 footer .yt { display: inline-block; }
-footer .yt img { height: 40px; width: auto; display: block; }
+footer .yt img { height: 90px; width: auto; display: block; }
