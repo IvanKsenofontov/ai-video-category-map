@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Video Category Map</title>
+<meta name="description" content="An internal research tool that measures which content categories fully AI-generated videos on YouTube belong to, using public data from the YouTube Data API.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="./">AI Video Category Map</a>
+  <nav>
+    <a href="./" aria-current="page">About</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+  </nav>
+</header>
+<main>
+  <h1>AI Video Category Map</h1>
+  <p class="meta">An internal research tool of an independent developer · Status: in development · Last updated December 6, 2026</p>
+
+  <p>AI Video Category Map is a research tool for an independent creator. Within the developer's own sample of about 800 channels found through YouTube search, it tags which channels publish fully AI-generated videos and in which content categories, and compares public statistics of these channels. It reads public data through the YouTube Data API. The developer uses the results to plan original channels of their own.</p>
+
+  <h2>What the tool does</h2>
+  <ul>
+    <li>Finds popular videos by country, duration and date range with the YouTube Data API search.</li>
+    <li>Reads public metadata and public statistics of these videos and their channels: publication date, duration, language, channel country, Made for Kids status, public view and subscriber counts.</li>
+    <li>Tags each channel with a content category and marks whether its videos are fully AI-generated. The AI-generated mark is assigned by looking at the public video itself, manually and with the Google Gemini API, which accepts public YouTube video URLs.</li>
+    <li>Computes simple metrics per category within the sample: number of sampled channels, medians and quartiles of public view counts, upload frequency, share of videos up to 180 seconds, share of videos marked Made for Kids, growth of channel views between two snapshots taken 7 days apart.</li>
+    <li>The developer runs the analysis with AI assistants: Google Gemini (watches public videos by URL) and Anthropic Claude (writes and runs the analysis scripts).</li>
+    <li>Labels every tag and metric it computes as calculated by the developer, not sourced from the YouTube API.</li>
+  </ul>
+
+  <h2>What the tool does not do</h2>
+  <ul>
+    <li>It does not download or store videos, audio or thumbnails.</li>
+    <li>It does not scrape YouTube pages and does not use scraped YouTube data.</li>
+    <li>It has no user accounts, does not ask anyone to sign in and does not access private data of any YouTube user.</li>
+    <li>It is not sold, licensed or distributed, and it shows no ads.</li>
+  </ul>
+
+  <h2>Access</h2>
+  <p class="note">The tool runs on the developer's own computer and is used only by the developer. This website describes it and holds its <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Questions, or a request to delete data about your channel: <a href="https://github.com/IvanKsenofontov/ai-video-category-map/issues">open an issue in this website's repository</a>.</p>
+</main>
+<footer>
+  <div class="links">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+    <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>
+    <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>
+  </div>
+  <a class="yt" href="https://www.youtube.com/"><img src="img/developed-with-youtube-sentence-case-dark.png" alt="Developed with YouTube"></a>
+</footer>
+</body>
+</html>
